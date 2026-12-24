@@ -1,0 +1,60 @@
+EXPLORATORY DATA ANALYSIS REPORT
+ROLLER COASTER DATASET
+=======================================================
+
+1. INTRODUCTION
+This project performs Exploratory Data Analysis on a roller coaster dataset using Python.
+The objective is to understand patterns, distributions, and relationships in roller coaster characteristics.
+
+2. DATASET OVERVIEW
+Original dataset shape: (1087, 56)
+Cleaned dataset shape: (1087, 56)
+Number of columns: 56
+Number of records: 1087
+
+3. DATA CLEANING
+Original missing values: 29435
+Original duplicate rows: 0
+Missing values after cleaning: 0
+Duplicate rows after cleaning: 0
+Duplicate rows were removed. Missing numerical values were filled using column medians, and missing categorical values were labelled Unknown.
+
+4. NUMERICAL SUMMARY
+        Inversions  year_introduced     latitude    longitude  speed1_value    speed_mph  height_value    height_ft  Inversions_clean  Gforce_clean
+count  1087.000000      1087.000000  1087.000000  1087.000000   1087.000000  1087.000000   1087.000000  1087.000000       1087.000000   1087.000000
+mean      1.326587      1994.986201    38.858292   -50.464749     53.319043    48.766697     88.388261    92.898436          1.326587      3.941389
+std       2.030854        23.475248    13.434741    64.300221     21.751123    15.487959    128.409073    26.927396          2.030854      0.576787
+min       0.000000      1884.000000   -48.261700  -123.035700      5.000000     5.000000      4.000000    13.100000          0.000000      0.800000
+25%       0.000000      1989.000000    37.395900   -82.418750     41.000000    40.000000     45.900000    91.200000          0.000000      4.000000
+50%       0.000000      2000.000000    40.289800   -76.653600     50.000000    49.700000     79.000000    91.200000          0.000000      4.000000
+75%       2.000000      2010.000000    42.107900    -3.055700     60.000000    55.900000    109.300000    91.200000          2.000000      4.000000
+max      14.000000      2022.000000    63.230900   153.426500    240.000000   149.100000   3937.000000   377.300000         14.000000     12.000000
+
+5. VISUALIZATION ANALYSIS
+Six visualizations were generated:
+- Missing Values Analysis
+- Roller Coaster Speed Distribution
+- Roller Coaster Height Distribution
+- Introduction Year Distribution
+- Top 10 Manufacturers
+- Numerical Correlation Heatmap
+
+6. KEY DATASET OBSERVATIONS
+speed_mph: Minimum = 5.00, Maximum = 149.10, Average = 48.77
+height_ft: Minimum = 13.10, Maximum = 377.30, Average = 92.90
+year_introduced: Minimum = 1884.00, Maximum = 2022.00, Average = 1994.99
+
+Top 5 manufacturers:
+Manufacturer
+Vekoma                  135
+Bolliger & Mabillard    119
+Intamin                  99
+Mack Rides               62
+Unknown                  59
+
+7. CONCLUSION
+The analysis provides an overview of roller coaster characteristics, including speed, height, introduction year, manufacturers, and numerical relationships.
+The visualizations help identify patterns and support further exploration of the dataset.
+
+8. TOOLS AND TECHNOLOGIES
+Python, Pandas, NumPy, Matplotlib and Seaborn.
